@@ -1,0 +1,24 @@
+# dependencies and build output
+node_modules/
+RevitMcpBridge/bin/
+RevitMcpBridge/obj/
+
+# Revit files (may contain Autodesk template content or private models)
+*.rvt
+*.rfa
+*.rte
+*.0???.rvt
+backup/
+
+# reference images: only our own synthetic test image is published
+test-images/*
+!test-images/koridor.png
+
+# generated scene JSON (re-created by the scene scripts)
+scenes/*.json
+
+# local tooling
+.claude/
+.vs/
+*.user
+*.log

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Revit MCP Bridge</Name>
+    <Assembly>RevitMcpBridge\RevitMcpBridge.dll</Assembly>
+    <AddInId>6E2B7C1A-4F3D-4B8E-9A51-2C7D8E0F1A23</AddInId>
+    <FullClassName>RevitMcpBridge.App</FullClassName>
+    <VendorId>RMCP</VendorId>
+    <VendorDescription>Revit MCP Bridge (local)</VendorDescription>
+  </AddIn>
+</RevitAddIns>

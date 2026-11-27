@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "revit-image": {
+      "command": "node",
+      "args": ["mcp-server/src/index.js"],
+      "env": { "REVIT_MCP_PORT": "8765" }
+    }
+  }
+}
